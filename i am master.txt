@@ -1,9 +1,2 @@
 i am master
-<<<<<<< HEAD
-login
-payment
-
-=======
-payment
-google pay
->>>>>>> 0aec72c (google pay)
+comment
